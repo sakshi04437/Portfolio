@@ -2,14 +2,17 @@ import { RevealOnScroll } from "../RevealOnScroll";
 
 export const About = () => {
   const frontendSkills = [
+    "HTML",
+    "CSS",
     "React",
-    "Vue",
     "TypeScript",
     "TailwindCSS",
-    "Svelte",
+    "Next",
+    "JavaScript"
+
   ];
 
-  const backendSkills = ["Node.js", "Python", "AWS", "MongoDB", "GraphQL"];
+  const backendSkills = ["Node.js", "Docker", "MongoDB", "SQL", "Express.js"];
 
   return (
     <section
@@ -69,43 +72,48 @@ export const About = () => {
               <h3 className="text-xl font-bold mb-4"> 🏫 Education </h3>
               <ul className="list-disc list-inside text-gray-300 space-y-2">
                 <li>
-                  <strong> B.S. in Computer Science </strong> - XYZ University
-                  (2016-2020)
+                  <strong> Bachelor in Computer Science </strong> -IGNOU
+                  (2023-present)
                 </li>
                 <li>
-                  Relevant Coursework: Data Structures, Web Development, Cloud
-                  Computing...
+                  Relevant Coursework: Data Structures, Web Development.
                 </li>
               </ul>
             </div>
             <div className="p-6 rounded-xl border-white/10 border hover:-translate-y-1 transition-all">
-              <h3 className="text-xl font-bold mb-4"> 💼 Work Experience </h3>
+              <h3 className="text-xl font-bold mb-4"> 💼 Certification </h3>
               <div className="space-y-4 text-gray-300">
                 <div>
                   <h4 className="font-semibold">
-                    {" "}
-                    Software Engineer at ABC Corp (2020 - Present){" "}
+                    
+                      Data Structure and Algorithm
+                    
+                    
+                    {/* {" "}
+                    Software Engineer at ABC Corp (2020 - Present){" "} */}
                   </h4>
-                  <p>
-                    Developed and maintained microservices for cloud-based
-                    applications.
-                  </p>
+                  <h4 className="font-semibold">
+                    
+                      Web Development
+                    
+                    {/* {" "}
+                    Software Engineer at ABC Corp (2020 - Present){" "} */}
+                  </h4>
                 </div>
 
-                <div>
-                  <h4 className="font-semibold">
+                {/* <div>
+                  {/* <h4 className="font-semibold">
                     {" "}
                     Intern at DEF Startups (2019){" "}
-                  </h4>
-                  <p>
+                  </h4> */}
+                  {/* <p>
                     Assisted in building front-end components and integration
                     REST APIs
-                  </p>
-                </div>
+                  </p> */}
+                </div> 
               </div>
             </div>
           </div>
-        </div>
       </RevealOnScroll>
     </section>
   );

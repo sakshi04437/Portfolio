@@ -91,6 +91,8 @@ export const Contact = () => {
             </button>
           </form>
         </div>
+
+        
       </RevealOnScroll>
     </section>
   );
